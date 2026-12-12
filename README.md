@@ -1,5 +1,4 @@
 # Kira Ricarte's Data Journalism Final
-<!DOCTYPE html>
 <html lang="en">
 <head>
 </head>
