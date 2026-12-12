@@ -2,7 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title> Number of Affordable Housing Construction Projects Cut Nearly in Half in 2026</title>
 </head>
 
 <body>
@@ -13,7 +12,11 @@
     DEK:  In 2026, the number of new housing projects has dropped by almost 40% from 2025 levels.
 </p>
 
-<img src="/Users/kiraricarte/Downloads/8B8065C0-A1E2-4E09-B0C6-8190C806F664.JPG" alt="A Street in Manhattan on Nov. 13, 2026" width="700" height="350" />
+<img src="Data Journalism Final/Image/8B8065C0-A1E2-4E09-B0C6-8190C806F664.JPG" alt="A Street in Manhattan on Nov. 13, 2026" width="700" height="350" />
+
+<p>
+    <h6>Caption: A Street in Lower Manhattan. Nov. 13, 2026./Kira Ricarte</h6>
+</p>
 
 <p>
     In 2026, the number of new construction projects for affordable housing in NYC has dropped 40%.
@@ -38,6 +41,8 @@ This has been revealed in the Affordable Housing Production by Building reports 
 <p>
    The HPD has been reached out to comment, but the city department has yet to respond on why the number of construction projects has decreased dramatically.
 </p>
+
+<p>This is a developing story.</p>
 
 </body>
 </html>
