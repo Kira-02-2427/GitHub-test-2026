@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<html>
 <html lang="en">
 <head>
     <title> Number of Affordable Housing Construction Projects Cut Nearly in Half in 2026</title>
@@ -33,10 +33,10 @@ h2{
 
 <body>
 <p>
-   <h2> HED:  Number of Affordable Housing Construction Projects Cut Nearly in Half in 2026 </h2>
+   <h2> Number of Affordable Housing Construction Projects Cut Nearly in Half in 2026 </h2>
 </p>
 <p>
-    DEK:  In 2026, the number of new housing projects has dropped by almost 40% from 2025 levels.
+    <h4>In 2026, the number of new housing projects has dropped by almost 40% from 2025 levels. </h4>
 </p>
 
 
