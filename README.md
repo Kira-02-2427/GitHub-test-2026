@@ -19,6 +19,14 @@
 </p>
 
 <p>
+   <h5>By: Kira Ricarte</h5>
+</p>
+
+<p>
+   <h5>DECEMBER 12, 2026</h5>
+</p>
+
+<p>
     In 2026, the number of new construction projects for affordable housing in NYC has dropped 40%.
 </p>
 <p>
