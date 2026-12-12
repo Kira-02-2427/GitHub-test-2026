@@ -6,10 +6,10 @@
 
 <body>
 <p>
-   <h2> HED:  Number of Affordable Housing Construction Projects Cut Nearly in Half in 2026 </h2>
+   <h2> Number of Affordable Housing Construction Projects Cut Nearly in Half in 2026 </h2>
 </p>
 <p>
-    DEK:  In 2026, the number of new housing projects has dropped by almost 40% from 2025 levels.
+   <h4> In 2026, the number of new housing projects has dropped by almost 40% from 2025 levels.</h4>
 </p>
 
 <img src="Data Journalism Final/Image/8B8065C0-A1E2-4E09-B0C6-8190C806F664.JPG" alt="A Street in Manhattan on Nov. 13, 2026" width="700" height="350" />
